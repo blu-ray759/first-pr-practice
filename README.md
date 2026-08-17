@@ -1,6 +1,6 @@
 # Temperature Converter
 
-Small utility fuctions for converting between Celsius, Fahrenheit, and Kelvin.
+Small utility functions for converting between Celsius, Fahrenheit, and Kelvin.
 
 ## Functions
 
